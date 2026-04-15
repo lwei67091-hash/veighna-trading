@@ -1,0 +1,4 @@
+vnpy>=3.9.0
+pandas
+numpy
+talib
