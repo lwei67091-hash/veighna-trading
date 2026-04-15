@@ -21,3 +21,4 @@ python run.py
 - `scripts/` - 脚本工具
 - `data/` - 数据存储
 - `logs/` - 日志文件
+# veighna-trading
